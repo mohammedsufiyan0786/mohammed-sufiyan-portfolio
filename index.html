@@ -2,192 +2,169 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Mohammed Sufiyan H. — Mechanical Design Engineer offering 2D drawings, 3D CAD modelling, FEA and CFD support for freelance and contract projects.">
-<title>Mohammed Sufiyan H. | Mechanical Design Engineer</title>
+<meta name="theme-color" content="#050a24">
+<meta name="description" content="Mohammed Sufiyan H. — Mechanical Design Engineer. 2D drawings, 3D CAD modelling, FEA and CFD support for product development and manufacturing teams.">
+<title>Mohammed Sufiyan H. | Mechanical Design & Engineering Analysis</title>
 <style>
-:root{--navy:#0e2038;--navy2:#16304f;--blue:#2c5f93;--orange:#e8742c;--orange-d:#c85f1d;--bg:#f6f7f9;--card:#fff;--ink:#1a2536;--muted:#5d6b7e;--line:#e1e5eb;--tint:#eef3f9}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.65;font-size:16px}
-a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--orange);outline-offset:2px}
-.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-h1,h2,h3{line-height:1.15;margin:0;color:var(--navy);letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:18px}
-section{padding:84px 0}
-.label{font-size:13px;font-weight:700;color:var(--orange-d);margin-bottom:10px}
-.lead{color:var(--muted);max-width:560px;margin:12px 0 0}
-.head{margin-bottom:38px}
+:root{--night:#050a24;--indigo:#0c1566;--blue:#3358f4;--blue-d:#2646d6;--cyan:#4fe3f0;--amber:#ffb454;--ink:#0d1530;--muted:#5b6682;--paper:#f4f6fc;--line:#e1e6f2;--tint:#eaf0ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+a{color:inherit;text-decoration:none}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.12;letter-spacing:-.03em;color:var(--ink)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(1140px,calc(100% - 40px));margin:auto}section{padding:92px 0}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+h2{font-size:clamp(28px,3.8vw,42px);margin-bottom:14px}h3{font-size:18px;margin-bottom:8px}p{color:var(--muted)}
+.grad{background:linear-gradient(90deg,#6f8dff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.grad-d{background:linear-gradient(90deg,var(--blue),#18b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:8px;background:var(--blue);color:#fff;font:700 14px inherit;border:1px solid var(--blue);cursor:pointer;transition:.2s}
+.btn:hover{background:var(--blue-d);transform:translateY(-2px)}
+.btn.cy{background:var(--cyan);border-color:var(--cyan);color:#04122e}.btn.cy:hover{background:#8af0f7}
+.btn.line{background:transparent;color:var(--blue);border-color:#b9c6f5}.btn.line:hover{background:var(--tint)}
+.btn.sm{padding:9px 16px;font-size:13px}
 /* nav */
-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-weight:800;color:var(--navy);font-size:17px;letter-spacing:-.01em}
-.links{display:flex;gap:26px;font-size:14px;font-weight:600;color:var(--muted)}.links a:hover,.links a.on{color:var(--navy)}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;background:var(--orange);color:#fff;font-weight:700;font-size:15px;border:2px solid var(--orange);border-radius:8px;cursor:pointer;font-family:inherit;transition:background .2s,transform .2s}
-.btn:hover{background:var(--orange-d);border-color:var(--orange-d)}.btn:active{transform:translateY(1px)}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}.btn.ghost:hover{background:#fff;color:var(--navy);border-color:#fff}
-.btn.sm{padding:9px 16px;font-size:14px}
-.menu{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:700;color:var(--navy);font-family:inherit}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(5,10,36,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:66px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:800;font-size:17px;color:#fff;letter-spacing:-.02em}.brand b{color:var(--cyan)}
+.links{display:flex;gap:28px;font-size:13px;font-weight:600;color:#c6d0ee}.links a:hover{color:#fff}
+.menu{display:none;background:none;border:1px solid rgba(255,255,255,.3);color:#fff;border-radius:8px;padding:7px 12px;font:600 13px inherit}
 /* hero */
-.hero{background:linear-gradient(160deg,var(--navy),var(--navy2));color:#fff;padding:84px 0 92px}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
-.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);padding:7px 14px;border-radius:99px;font-size:13px;color:#dbe6f3}
-.badge i{width:8px;height:8px;border-radius:50%;background:#4ade80}
-.hero h1{color:#fff;font-size:clamp(36px,5.4vw,60px);margin:22px 0 18px;letter-spacing:-.035em}
-.hero p{color:#c4d2e3;font-size:18px;max-width:560px;margin:0 0 30px}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-.panel{background:#fff;color:var(--ink);border-radius:14px;padding:26px;box-shadow:0 24px 50px rgba(0,0,0,.25)}
-.panel h3{font-size:16px;margin-bottom:14px}.panel ul{list-style:none;padding:0;margin:0}
-.panel li{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}.panel li:first-child{border:0}
-.panel li:before{content:"✓";color:var(--orange-d);font-weight:800}
-.panel small{display:block;margin-top:14px;color:var(--muted);font-size:13px}
-/* strip */
-.strip{background:#fff;border-bottom:1px solid var(--line)}.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.strip div{padding:22px 18px;border-right:1px solid var(--line)}.strip div:last-child{border:0}.strip b{display:block;color:var(--navy);font-size:18px}.strip span{font-size:13px;color:var(--muted)}
-/* cards */
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;transition:box-shadow .2s,border-color .2s}
-.card:hover{box-shadow:0 12px 30px rgba(14,32,56,.09);border-color:#cbd5e1}
-.ico{width:42px;height:42px;border-radius:10px;background:var(--tint);color:var(--blue);display:grid;place-items:center;font-weight:800;margin-bottom:16px}
-.card p{margin:8px 0 0;color:var(--muted);font-size:15px}
-/* process */
-.alt{background:#fff;border-block:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
-.step{position:relative;padding-top:18px;border-top:3px solid var(--line)}.step:before{counter-increment:s;content:counter(s);display:block;font-weight:800;color:var(--orange-d);margin-bottom:6px}
-.step p{margin:8px 0 0;color:var(--muted);font-size:15px}
-/* projects */
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.filters button{border:1px solid var(--line);background:#fff;padding:9px 16px;border-radius:99px;font-weight:600;font-size:14px;color:var(--muted);cursor:pointer;font-family:inherit}
-.filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
-.proj{display:flex;flex-direction:column}.proj .tag{font-size:12px;font-weight:700;color:var(--blue)}.proj h3{margin:8px 0 0}
-.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.chips span{font-size:12px;background:var(--tint);color:#34506f;padding:4px 10px;border-radius:6px}
-.hide{display:none}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#050a24 0%,#0a1352 50%,#1b2fc9 100%);color:#fff;text-align:center;padding:170px 0 120px}
+.hero svg.bp{position:absolute;inset:0;width:100%;height:100%;opacity:.55;pointer-events:none}
+.hero .wrap{position:relative}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:600;color:#cfe0ff;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);padding:6px 14px;border-radius:99px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.15)}
+.hero h1{color:#fff;font-size:clamp(40px,7vw,78px);letter-spacing:-.045em;margin:26px 0 14px}
+.hero .tag{font-size:clamp(16px,2vw,20px);color:#dbe5ff;margin:0 auto 22px;max-width:640px}
+.tools{font-size:13px;color:var(--cyan);display:flex;gap:6px 16px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}.tools span+span:before{content:"·";margin-right:16px;color:#7f93d9}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}.btn.ghost:hover{background:#fff;color:var(--night)}
 /* about */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:56px}
-.about p{color:#465569;margin:0 0 16px}
-.exp{border-left:2px solid var(--line);padding-left:22px}.exp div{margin-bottom:24px;position:relative}.exp div:before{content:"";position:absolute;left:-29px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--orange);border:3px solid var(--bg)}
-.exp small{color:var(--orange-d);font-weight:700;font-size:13px}.exp h3{margin:2px 0}.exp span{color:var(--muted);font-size:14px}
-.tools{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tools h3{font-size:15px;margin-bottom:10px}.tools .chips{padding:0;margin:0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.about h2{font-size:clamp(26px,3.2vw,36px)}
+.stats{display:flex;gap:40px;margin-top:30px;flex-wrap:wrap}.stats div{display:flex;align-items:center;gap:10px}.stats b{font-size:44px;line-height:1;color:var(--blue);letter-spacing:-.04em}.stats span{font-size:12px;color:var(--muted);line-height:1.3;max-width:90px}
+.about .acts{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+/* why */
+.why{display:grid;grid-template-columns:1fr 1fr;padding:0}
+.why .viz{background:linear-gradient(140deg,#16208f,#3358f4 70%,#18b6d4);display:grid;place-items:center;padding:56px 30px;min-height:420px}
+.why .viz svg{width:min(430px,100%);height:auto}
+.why .txt{background:var(--night);color:#fff;padding:64px max(24px,5vw);display:flex;flex-direction:column;justify-content:center}
+.why h2{color:#fff;font-size:clamp(26px,3vw,34px);margin-bottom:26px}
+.why ul{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.why li{display:grid;grid-template-columns:22px 1fr;gap:12px}.why li:before{content:"✓";width:20px;height:20px;border-radius:50%;background:var(--cyan);color:#04122e;font-size:12px;font-weight:900;display:grid;place-items:center;margin-top:3px}
+.why li b{display:block;color:#fff;font-size:15px}.why li span{color:#aab8de;font-size:13px}
+/* cards */
+.head{max-width:680px;margin-bottom:40px}.head p{margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(20,40,120,.12);border-color:#c5d1f5}
+.ico{width:44px;height:44px;border-radius:11px;background:linear-gradient(135deg,var(--tint),#d6f6fa);color:var(--blue);display:grid;place-items:center;font-weight:800;font-size:13px;margin-bottom:16px}
+.card p{font-size:14px;margin:0}.card .del{margin-top:14px;padding-top:12px;border-top:1px solid var(--line);font-size:12px}.card .del b{color:var(--ink)}
+.alt{background:var(--paper)}
+/* projects */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:99px;padding:8px 15px;font:600 13px inherit;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--indigo);border-color:var(--indigo);color:#fff}
+.proj{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.pv{height:140px;display:grid;place-items:center;color:#fff;font-weight:800;letter-spacing:.16em;font-size:18px;background:linear-gradient(135deg,#0c1566,#3358f4);position:relative}
+.pv:before{content:"";position:absolute;width:150px;height:150px;border:1px dashed rgba(255,255,255,.3);border-radius:50%}
+.pv.b{background:linear-gradient(135deg,#0a1352,#18b6d4)}.pv.c{background:linear-gradient(135deg,#1b2fc9,#7a5cff)}
+.pb{padding:22px;display:flex;flex-direction:column;flex:1}.pb .t{font-size:11px;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.1em}
+.pb h3{margin:8px 0}.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto;padding-top:16px}.chips span{font-size:11px;font-weight:600;background:var(--tint);color:#34479a;padding:4px 9px;border-radius:6px}
+.hide{display:none}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{border-top:3px solid var(--line);padding-top:18px}.step:before{counter-increment:s;content:"0" counter(s);font-weight:800;font-size:13px;color:var(--blue)}
+.step h3{margin:8px 0 6px}.step p{font-size:14px;margin:0}
+/* tools */
+.tgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tgrid h3{font-size:15px}.tgrid .chips{padding:0;margin-top:12px}
 /* contact */
-.contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .lead{color:#b7c6d9}
-.cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-.info p{margin:22px 0 0}.info small{display:block;color:#8fa6c1;font-size:13px}.info a,.info span{font-weight:600}
-form{background:#fff;color:var(--ink);padding:28px;border-radius:14px;display:grid;gap:16px}
-label{font-weight:600;font-size:14px;display:grid;gap:6px}
-input,textarea,select{font:inherit;padding:12px 14px;border:1px solid #cbd3de;border-radius:8px;background:#fff;color:var(--ink)}
-textarea{min-height:120px;resize:vertical}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.note{font-size:13px;color:var(--muted);margin:0}
-footer{background:#091628;color:#8fa0b5;font-size:13px;padding:22px 0}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-@media(max-width:900px){.hero-grid,.about,.cgrid{grid-template-columns:1fr}.grid3,.tools{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
-@media(max-width:640px){section{padding:58px 0}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;gap:0;padding:8px 20px 16px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:12px 0}.menu{display:block}.nav .btn.sm{display:none}.grid3,.tools,.steps,.row{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr 1fr}.strip div:nth-child(2){border-right:0}.strip div:nth-child(-n+2){border-bottom:1px solid var(--line)}.hero{padding:56px 0 64px}}
+.contact{background:linear-gradient(160deg,var(--night),#0c1566);color:#fff}.contact h2{color:#fff}.contact p{color:#b5c3ea}
+.cg{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.cl{display:grid;gap:12px;margin-top:26px}.cl div{padding:14px 16px;border:1px solid rgba(255,255,255,.15);border-radius:10px;background:rgba(255,255,255,.05)}.cl small{display:block;color:#8fa4de;font-size:11px}.cl a,.cl span{font-weight:600;color:#fff;font-size:14px;overflow-wrap:anywhere}
+form{background:#fff;padding:28px;border-radius:16px;display:grid;gap:15px;color:var(--ink)}
+label{display:grid;gap:6px;font-size:13px;font-weight:700}input,textarea,select{font:inherit;padding:12px 14px;border:1px solid #cbd5ea;border-radius:8px;background:#fff;color:var(--ink)}
+textarea{min-height:120px;resize:vertical}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}.note{font-size:12px;margin:0;color:var(--muted)}
+footer{background:#030720;color:#8b97bd;font-size:13px;padding:24px 0}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:900px){.about,.cg{grid-template-columns:1fr;gap:34px}.why{grid-template-columns:1fr}.grid3,.tgrid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){section{padding:64px 0}.hero{padding:130px 0 80px}.links{display:none;position:absolute;top:66px;left:0;right:0;background:#050a24;flex-direction:column;gap:0;padding:6px 20px 16px}.links.open{display:flex}.links a{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}.menu{display:block}.nav .btn{display:none}.grid3,.tgrid,.steps,.row{grid-template-columns:1fr}.stats{gap:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#home">Mohammed Sufiyan H.</a>
-<nav class="links" id="links"><a href="#services">Services</a><a href="#process">Process</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
-<a class="btn sm" href="#contact">Get a quote</a>
+<a class="brand" href="#home">Sufiyan<b>.</b>Engineering</a>
+<nav class="links" id="links"><a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#contact">Contact</a></nav>
+<a class="btn cy sm" href="#contact">Start a project</a>
 <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
 </div></header>
 <main id="home">
-<section class="hero"><div class="wrap hero-grid">
-<div>
-<span class="badge"><i></i>Available for new projects</span>
-<h1>Mechanical design and analysis, delivered clearly.</h1>
-<p>I help engineering teams and product companies with 2D drawings, 3D CAD models, FEA and CFD support. You get clean files, clear communication and on-time delivery.</p>
-<div class="cta"><a class="btn" href="#contact">Start a project</a><a class="btn ghost" href="#projects">View my work</a></div>
-</div>
-<aside class="panel"><h3>What you can expect</h3>
-<ul><li>Editable CAD files and PDF drawings</li><li>Clear scope before work begins</li><li>Revisions included in the agreed scope</li><li>Replies within one working day</li></ul>
-<small>Tools: SolidWorks, CATIA V5, Creo, NX, AutoCAD, ANSYS</small></aside>
+<section class="hero">
+<svg class="bp" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#6f8dff" stroke-width="1"><circle cx="170" cy="470" r="150"/><circle cx="170" cy="470" r="100" stroke-dasharray="6 6"/><circle cx="1040" cy="150" r="170"/><circle cx="1040" cy="150" r="110" stroke-dasharray="6 6"/><path d="M0 470h340M170 300v340M870 150h340M1040 -20v340" stroke-dasharray="3 7"/><path d="M0 560h1200M0 80h1200" stroke-opacity=".35"/></g><g fill="#4fe3f0"><circle cx="170" cy="470" r="3"/><circle cx="1040" cy="150" r="3"/><circle cx="320" cy="470" r="3"/><circle cx="1040" cy="260" r="3"/></g></svg>
+<div class="wrap">
+<span class="pill"><i></i>Available for freelance and contract projects</span>
+<h1>Mohammed <span class="grad">Sufiyan H.</span></h1>
+<p class="tag">Mechanical design, CAD modelling and engineering analysis for product development and manufacturing teams.</p>
+<div class="tools"><span>SolidWorks</span><span>CATIA V5</span><span>Creo</span><span>ANSYS</span><span>Fluent</span><span>nTop</span></div>
+<div class="cta"><a class="btn cy" href="#contact">Start a project</a><a class="btn ghost" href="#projects">View projects</a></div>
 </div></section>
 
-<div class="strip"><div class="wrap">
-<div><b>2D &amp; 3D</b><span>Drawings and CAD models</span></div>
-<div><b>FEA &amp; CFD</b><span>ANSYS-based analysis</span></div>
-<div><b>HVAC</b><span>Industrial packaged AC design</span></div>
-<div><b>Remote</b><span>Projects worldwide</span></div>
-</div></div>
-
-<section id="services"><div class="wrap">
-<div class="head"><div class="label">Services</div><h2>What I can do for you</h2><p class="lead">Choose a single service or combine them for a complete design workflow.</p></div>
-<div class="grid3">
-<div class="card"><div class="ico">2D</div><h3>Engineering drawings</h3><p>Detail and assembly drawings with dimensions, tolerances and revisions.</p></div>
-<div class="card"><div class="ico">3D</div><h3>CAD modelling</h3><p>Parts, assemblies and concept models, ready for review or manufacturing.</p></div>
-<div class="card"><div class="ico">P</div><h3>Product design support</h3><p>Design development, modifications and refinement of existing products.</p></div>
-<div class="card"><div class="ico">F</div><h3>FEA support</h3><p>Structural analysis setup, results and a clear summary of findings.</p></div>
-<div class="card"><div class="ico">C</div><h3>CFD support</h3><p>Flow and thermal simulation with post-processing and plots.</p></div>
-<div class="card"><div class="ico">D</div><h3>Design documentation</h3><p>Technical notes, calculations and presentations your team can use.</p></div>
+<section id="about"><div class="wrap about">
+<div><div class="kicker">About</div><h2>Mechanical design with a focus on <span class="grad-d">clarity and reliability</span></h2></div>
+<div>
+<p>I'm a Mechanical Design Engineer working on industrial packaged air-conditioning and HVAC systems, and I take on independent design projects alongside. My work covers drawings, 3D models, product development and FEA/CFD support.</p>
+<p>Every project starts with clear requirements and an agreed scope, and ends with organised files your team can use straight away.</p>
+<div class="stats"><div><b>10+</b><span>CAD and CAE tools</span></div><div><b>8+</b><span>projects delivered</span></div></div>
+<div class="acts"><a class="btn" href="#contact">Start a project</a><a class="btn line" href="#projects">View portfolio</a></div>
 </div></div></section>
 
-<section class="alt" id="process"><div class="wrap">
-<div class="head"><div class="label">Process</div><h2>How we work together</h2><p class="lead">Four simple steps, so you always know what comes next.</p></div>
+<section class="why" aria-label="Why work with me">
+<div class="viz"><svg viewBox="0 0 400 300" role="img" aria-label="Technical drawing illustration"><g fill="none" stroke="#fff" stroke-width="1.5"><circle cx="200" cy="140" r="86"/><circle cx="200" cy="140" r="58" stroke-dasharray="7 5" stroke-opacity=".8"/><circle cx="200" cy="140" r="22"/><path d="M80 140h240M200 20v240" stroke-dasharray="10 4 2 4" stroke-opacity=".7"/><path d="M114 250h172M114 244v12M286 244v12" stroke="#4fe3f0"/><path d="M300 54l30-30M330 24h40" stroke="#4fe3f0"/></g><g fill="#fff" font-size="11" font-family="monospace"><text x="200" y="268" text-anchor="middle">Ø 172</text><text x="334" y="20">R86</text><text x="20" y="290" fill="#cfe0ff">SCALE 1:1 · ALL DIMS IN MM</text></g></svg></div>
+<div class="txt"><h2>Why work with me</h2><ul>
+<li><div><b>Requirements first</b><span>Scope, inputs and deliverables are agreed before work begins.</span></div></li>
+<li><div><b>Design and analysis together</b><span>CAD, FEA and CFD in one workflow, so design decisions are backed by data.</span></div></li>
+<li><div><b>Clean, reviewable handover</b><span>Organised files, clear assumptions and documentation your team can build on.</span></div></li>
+</ul></div></section>
+
+<section id="services"><div class="wrap">
+<div class="head"><div class="kicker">What I do</div><h2>Engineering services for <span class="grad-d">design and analysis</span></h2><p>Hire me for a single task or a complete design workflow.</p></div>
+<div class="grid3">
+<article class="card"><div class="ico">2D</div><h3>Engineering drawings</h3><p>Part, assembly and fabrication drawings with dimensions, notes and revisions.</p><div class="del"><b>Deliverables:</b> PDF drawings, editable CAD files.</div></article>
+<article class="card"><div class="ico">3D</div><h3>3D CAD modelling</h3><p>Parts, assemblies and concept models prepared for review and development.</p><div class="del"><b>Deliverables:</b> Native CAD, STEP, STL, preview images.</div></article>
+<article class="card"><div class="ico">PD</div><h3>Product design support</h3><p>Concept development, design modifications and component integration.</p><div class="del"><b>Deliverables:</b> 3D models, layouts, design notes.</div></article>
+<article class="card"><div class="ico">FEA</div><h3>Structural analysis</h3><p>Model preparation, boundary conditions, results and engineering summaries.</p><div class="del"><b>Deliverables:</b> Setup details, plots, summaries.</div></article>
+<article class="card"><div class="ico">CFD</div><h3>Flow and thermal analysis</h3><p>CFD for fluid-flow and thermal problems, with clear post-processing.</p><div class="del"><b>Deliverables:</b> Contours, plots, simulation notes.</div></article>
+<article class="card"><div class="ico">HV</div><h3>HVAC design support</h3><p>Technical drafting and design support for air-conditioning and refrigeration equipment.</p><div class="del"><b>Deliverables:</b> Equipment drawings, documentation.</div></article>
+</div></div></section>
+
+<section class="alt" id="projects"><div class="wrap">
+<div class="head"><div class="kicker">Projects</div><h2>Selected <span class="grad-d">engineering work</span></h2><p>Design, analysis and automation projects. Detailed drawings and reports are available on request.</p></div>
+<div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="cad">CAD &amp; design</button><button aria-pressed="false" data-f="cfd">FEA &amp; CFD</button><button aria-pressed="false" data-f="auto">Robotics &amp; automation</button></div>
+<div class="grid3" id="pg">
+<article class="card proj" data-c="cad"><div class="pv">MOBILITY</div><div class="pb"><span class="t">Assistive concept</span><h3>Stair-climbing wheelchair</h3><p>Assisted-standing and stair-climbing wheelchair concept using a tri-star wheel mechanism.</p><div class="chips"><span>Mechanisms</span><span>CAD</span></div></div></article>
+<article class="card proj" data-c="cad"><div class="pv b">LIGHTWEIGHT</div><div class="pb"><span class="t">Additive manufacturing</span><h3>UAV wing component</h3><p>Lightweight wing-rib concept with NACA profiles and infill options from 10% to 80%.</p><div class="chips"><span>nTop</span><span>NACA</span><span>AM</span></div></div></article>
+<article class="card proj" data-c="cad auto"><div class="pv c">ROBOTICS</div><div class="pb"><span class="t">Robotic mechanism</span><h3>Pick-and-place robotic arm</h3><p>Mechanical design concept for a robotic arm with an approximately 5 kg payload target.</p><div class="chips"><span>3D CAD</span><span>Robotics</span></div></div></article>
+<article class="card proj" data-c="cfd"><div class="pv b">CFD</div><div class="pb"><span class="t">CFD and thermal</span><h3>Engine manifold analysis</h3><p>Flow and thermal analysis of an engine manifold in ANSYS Fluent.</p><div class="chips"><span>ANSYS Fluent</span><span>Thermal</span></div></div></article>
+<article class="card proj" data-c="cfd"><div class="pv c">RESEARCH</div><div class="pb"><span class="t">CFD research</span><h3>Taylor-Couette CO₂ absorption</h3><p>CFD study of Taylor-Couette flow for CO₂ absorption with MEA amine solution.</p><div class="chips"><span>CFD</span><span>Multiphase</span></div></div></article>
+<article class="card proj" data-c="cfd"><div class="pv">TRIBOLOGY</div><div class="pb"><span class="t">CFD analysis</span><h3>Lubrication film analysis</h3><p>Hydrodynamic lubrication film analysis using ANSYS Fluent.</p><div class="chips"><span>ANSYS Fluent</span></div></div></article>
+<article class="card proj" data-c="auto cad"><div class="pv b">AUTOMATION</div><div class="pb"><span class="t">Industrial automation</span><h3>Leather de-stacking machine</h3><p>Machine design for de-stacking leather and feeding it onto a conveyor, for KH Company.</p><div class="chips"><span>Machine design</span><span>Automation</span></div></div></article>
+<article class="card proj" data-c="cad"><div class="pv c">BIOMEDICAL</div><div class="pb"><span class="t">Rehabilitation device</span><h3>Hand exoskeleton</h3><p>CAD design of a hand exoskeleton concept for rehabilitation use.</p><div class="chips"><span>CAD</span><span>Mechatronics</span></div></div></article>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<div class="head"><div class="kicker">Process</div><h2>How we <span class="grad-d">work together</span></h2><p>Four clear steps, so you always know what comes next.</p></div>
 <div class="steps">
-<div class="step"><h3>Brief and scope</h3><p>Share your requirements, sketches or files. We agree on deliverables and timeline.</p></div>
+<div class="step"><h3>Brief and scope</h3><p>Share requirements, sketches or files. We agree deliverables and timeline.</p></div>
 <div class="step"><h3>Concept and modelling</h3><p>I build the 3D model and share progress for your feedback.</p></div>
 <div class="step"><h3>Drawings and analysis</h3><p>2D drawings, plus FEA or CFD where your scope includes them.</p></div>
 <div class="step"><h3>Review and handover</h3><p>Final revisions, files and documentation in the formats you need.</p></div>
 </div></div></section>
 
-<section id="projects"><div class="wrap">
-<div class="head"><div class="label">Projects</div><h2>Selected work</h2><p class="lead">Design, analysis and automation projects. Detailed drawings and reports are available on request.</p></div>
-<div class="filters" role="group" aria-label="Filter projects">
-<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="cad">CAD &amp; design</button><button aria-pressed="false" data-f="cfd">CFD &amp; analysis</button><button aria-pressed="false" data-f="auto">Automation</button></div>
-<div class="grid3" id="pg">
-<div class="card proj" data-c="cad"><span class="tag">Product concept</span><h3>Smart Stairs wheelchair</h3><p>Stair-climbing and assisted-standing wheelchair concept using a tri-star wheel mechanism.</p><div class="chips"><span>CAD</span><span>Mechanisms</span></div></div>
-<div class="card proj" data-c="cad"><span class="tag">Additive manufacturing</span><h3>UAV lightweight wing component</h3><p>Lightweight wing-rib concept with NACA profiles and infill options from 10% to 80%, including honeycomb and tetrahedral structures.</p><div class="chips"><span>nTop</span><span>NACA</span><span>AM</span></div></div>
-<div class="card proj" data-c="cad auto"><span class="tag">Robotics</span><h3>Pick-and-place robotic arm</h3><p>CAD for a robotic arm concept with an approximately 5 kg payload target.</p><div class="chips"><span>CAD</span><span>Robotics</span></div></div>
-<div class="card proj" data-c="cfd"><span class="tag">CFD and thermal</span><h3>Engine manifold analysis</h3><p>Flow and thermal analysis of an engine manifold in ANSYS Fluent.</p><div class="chips"><span>ANSYS Fluent</span><span>Thermal</span></div></div>
-<div class="card proj" data-c="cfd"><span class="tag">CFD research</span><h3>Taylor-Couette CO₂ absorption</h3><p>CFD study of Taylor-Couette flow for CO₂ absorption with MEA amine solution.</p><div class="chips"><span>CFD</span><span>Multiphase</span></div></div>
-<div class="card proj" data-c="cfd"><span class="tag">CFD and tribology</span><h3>Lubrication film analysis</h3><p>Hydrodynamic lubrication film analysis using ANSYS Fluent.</p><div class="chips"><span>ANSYS Fluent</span></div></div>
-<div class="card proj" data-c="auto cad"><span class="tag">Industrial automation</span><h3>Leather de-stacking machine</h3><p>Machine design for de-stacking leather and feeding it onto a conveyor, for KH Company.</p><div class="chips"><span>Machine design</span><span>Automation</span></div></div>
-<div class="card proj" data-c="cad"><span class="tag">Biomedical</span><h3>Hand exoskeleton for rehabilitation</h3><p>CAD design of a hand exoskeleton concept for rehabilitation use.</p><div class="chips"><span>CAD</span><span>Mechatronics</span></div></div>
+<section class="alt"><div class="wrap">
+<div class="head"><div class="kicker">Toolbox</div><h2>Software and <span class="grad-d">technical skills</span></h2></div>
+<div class="tgrid">
+<div class="card"><h3>CAD and drafting</h3><div class="chips"><span>SolidWorks</span><span>CATIA V5</span><span>Creo</span><span>NX</span><span>AutoCAD</span><span>NanoCAD</span><span>Blender</span><span>nTop</span></div></div>
+<div class="card"><h3>Simulation</h3><div class="chips"><span>ANSYS Workbench</span><span>Fluent</span><span>OpenFOAM</span><span>HyperMesh</span><span>FEA</span><span>CFD</span></div></div>
+<div class="card"><h3>Engineering</h3><div class="chips"><span>HVAC</span><span>Refrigeration</span><span>GD&amp;T</span><span>Python</span><span>MATLAB</span><span>C++</span></div></div>
 </div></div></section>
 
-<section class="alt" id="about"><div class="wrap">
-<div class="about">
-<div><div class="label">About</div><h2>Practical engineering, clear communication</h2>
-<p style="margin-top:18px">I'm a Mechanical Design Engineer working on industrial packaged air-conditioning and HVAC systems, and I take on independent design projects alongside.</p>
-<p>My work covers mechanical design, drafting, product development, FEA and CFD. I focus on clear requirements, sound engineering fundamentals and documentation that communicates the work accurately.</p></div>
-<div class="exp">
-<div><small>Sep 2026 – Present</small><h3>Junior Design Engineer</h3><span>Pragya Refrigeration and Electrical · HVAC</span><p style="font-size:14px;margin:6px 0 0">2D drawings in SolidWorks and NanoCAD, mechanical design and compressor selection support with RefComp.</p></div>
-<div><small>Aug 2025 – Present</small><h3>Freelance Design Engineer</h3><span>Independent projects</span><p style="font-size:14px;margin:6px 0 0">2D drawings, 3D CAD, design modifications and FEA/CFD support.</p></div>
-</div></div>
-<div style="margin-top:54px"><div class="label">Tools</div>
-<div class="tools" style="margin-top:14px">
-<div><h3>CAD and drafting</h3><div class="chips"><span>SolidWorks</span><span>CATIA V5</span><span>Creo</span><span>NX</span><span>AutoCAD</span><span>NanoCAD</span><span>Blender</span><span>nTop</span></div></div>
-<div><h3>Analysis</h3><div class="chips"><span>ANSYS Workbench</span><span>Fluent</span><span>OpenFOAM</span><span>HyperMesh</span><span>FEA</span><span>CFD</span></div></div>
-<div><h3>Engineering</h3><div class="chips"><span>HVAC</span><span>Refrigeration</span><span>GD&amp;T</span><span>Python</span><span>MATLAB</span><span>C++</span></div></div>
-</div></div>
-</div></section>
-
-<section class="contact" id="contact"><div class="wrap cgrid">
-<div class="info"><div class="label" style="color:#f4a066">Contact</div><h2>Tell me about your project</h2><p class="lead" style="margin-top:14px">Send a few details and I'll reply with questions, a clear scope and a way forward.</p>
-<p><small>Email</small><a href="mailto:mohammedsufiyanh01@gmail.com">mohammedsufiyanh01@gmail.com</a></p>
-<p><small>Phone</small><a href="tel:+919994558584">+91 99945 58584</a></p>
-<p><small>Location</small><span>Melvisharam, Tamil Nadu, India · Remote projects worldwide</span></p></div>
-<form id="f">
-<div class="row"><label>Your name<input name="n" required autocomplete="name"></label><label>Your email<input name="e" type="email" required autocomplete="email"></label></div>
-<label>Service needed<select name="s"><option>2D engineering drawings</option><option>3D CAD modelling</option><option>Product design support</option><option>FEA support</option><option>CFD support</option><option>Other</option></select></label>
-<label>Project details<textarea name="d" required placeholder="What do you need designed or analysed? Include timeline if you have one."></textarea></label>
-<button class="btn" type="submit">Send enquiry</button>
-<p class="note">This opens your email app with the details filled in.</p>
-</form>
-</div></section>
-</main>
-<footer><div class="wrap foot"><span>© 2026 Mohammed Sufiyan H.</span><span>Mechanical design · CAD · FEA · CFD</span></div></footer>
-<script>
-var m=document.getElementById('menu'),l=document.getElementById('links');
-m.onclick=function(){var o=l.classList.toggle('open');m.setAttribute('aria-expanded',o)};
-l.onclick=function(){l.classList.remove('open');m.setAttribute('aria-expanded','false')};
-var bs=document.querySelectorAll('.filters button'),cs=document.querySelectorAll('#pg .card');
-bs.forEach(function(b){b.onclick=function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-cs.forEach(function(c){c.classList.toggle('hide',b.dataset.f!=='all'&&c.dataset.c.indexOf(b.dataset.f)<0)})}});
-document.getElementById('f').onsubmit=function(e){e.preventDefault();var f=e.target;
-var body='Name: '+f.n.value+'\nEmail: '+f.e.value+'\nService: '+f.s.value+'\n\n'+f.d.value;
-location.href='mailto:mohammedsufiyanh01@gmail.com?subject='+encodeURIComponent('Project enquiry: '+f.s.value)+'&body='+encodeURIComponent(body)};
-</script>
-</body>
-</html>
-
-##future update 
+<section class="contact" id="contact"><div class="wrap cg"
